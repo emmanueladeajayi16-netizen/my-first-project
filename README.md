@@ -15,3 +15,4 @@ This repository documents my journey into GitHub, technology, and digital projec
 
 ## Learning Goals
 To develop practical technical skills, understand version control, and build projects that demonstrate my learning and professional growth.
+I am learning GitHub step by step and building my technical knowldge. 
